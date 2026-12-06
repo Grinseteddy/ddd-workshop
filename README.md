@@ -8,12 +8,12 @@ Skills für den Workshop **„Kein Code ohne Kontext: wie Collaborative Modeling
 ### Claude App (Web oder Desktop)
 1. Links in der Seitenleiste **Customize** bzw. **Plugins** öffnen.
 2. **Add → Add marketplace → Add from a repository**.
-3. `OWNER/ddd-workshop` eingeben und hinzufügen.
+3. `Grinseteddy/ddd-workshop` eingeben und hinzufügen.
 4. Das Plugin **ddd-workshop-skills** installieren.
 
 ### Claude Code
 ```
-/plugin marketplace add OWNER/ddd-workshop
+/plugin marketplace add Grinseteddy/ddd-workshop
 /plugin install ddd-workshop-skills@ddd-workshop
 ```
 
