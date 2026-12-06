@@ -1,0 +1,12 @@
+{
+  "name": "ddd-workshop",
+  "description": "Collaborative Modeling with LLMs – IT-Tage 2026, Frankfurt",
+  "owner": { "name": "Annegret Junker" },
+  "plugins": [
+    {
+      "name": "ddd-workshop-skills",
+      "source": "./plugins/ddd-workshop-skills",
+      "description": "Domain Storytelling, Visual Glossary, prototype, EventStorming and OpenAPI skills"
+    }
+  ]
+}

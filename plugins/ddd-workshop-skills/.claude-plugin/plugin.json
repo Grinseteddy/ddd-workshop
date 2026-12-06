@@ -1,0 +1,7 @@
+{
+  "name": "ddd-workshop-skills",
+  "version": "1.0.0",
+  "description": "Skills for the IT-Tage 2026 workshop 'Kein Code ohne Kontext': Domain Storytelling, Visual Glossary, clickable prototypes, EventStorming and OpenAPI from collaborative models.",
+  "author": { "name": "Annegret Junker" },
+  "keywords": ["ddd", "domain-storytelling", "visual-glossary", "eventstorming", "prototype", "openapi"]
+}
